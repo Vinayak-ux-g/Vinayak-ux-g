@@ -9,8 +9,8 @@ Developer building free tools that help developers grow. Currently focused on **
 - **Developer Score (0–100)** with a per-category breakdown: activity, repositories, README quality, community signals, consistency
 - **Profile Roast** — blunt feedback on what recruiters notice first when they open your GitHub
 - **README Generator** — builds a polished profile README from your real repository data
-- **26 free tools** — contribution heatmap viewer, GitHub skyline viewer, streak stats, language breakdown and more
-- **[Data blog](https://gitiq.gitiq.workers.dev/blog)** — 50+ guides on GitHub profile optimization, developer analytics and Git workflows
+- **32 free tools** — contribution heatmap viewer, GitHub skyline viewer, streak stats, language breakdown and more
+- **[Data blog](https://gitiq.gitiq.workers.dev/blog)** — 58 guides on GitHub profile optimization, developer analytics and Git workflows
 
 Try it on any profile — for example: [analyze torvalds on GitIQ](https://gitiq.gitiq.workers.dev/analyze/torvalds)
 
