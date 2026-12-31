@@ -14,6 +14,8 @@ Developer building free tools that help developers grow. Currently focused on **
 
 Try it on any profile — for example: [analyze torvalds on GitIQ](https://gitiq.gitiq.workers.dev/analyze/torvalds)
 
+[![GitIQ player card — Vinayak-ux-g](https://gitiq.gitiq.workers.dev/api/card/Vinayak-ux-g?type=player)](https://gitiq.gitiq.workers.dev/analyze/Vinayak-ux-g)
+
 ## Other projects
 
 - [CreditLens](https://github.com/Vinayak-ux-g/CreditLens) — end-to-end credit-risk analytics pipeline: Python, SQL, ML scorecard, interactive dashboards
